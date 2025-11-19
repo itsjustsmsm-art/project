@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Revision Page</title>
+
+  
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      height: 100vh;
+      background: url('img-7.jpeg') center/cover fixed no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 110%;
+      height: 110%;
+      background: inherit;
+      background-attachment: fixed;
+      filter: blur(4.5px);
+      transform: scale(1.1);
+      animation: moveBackground 1s linear infinite;
+      z-index: -1;
+    }
+
+    @keyframes moveBackground {
+      0% { transform: scale(1.1) translate(0, 0); }
+      50% { transform: scale(1.15) translate(-5px, -5px); }
+      100% { transform: scale(1.1) translate(10, 10); }
+    }
+
+    .content-box {
+      background-image: url(img-7.jpeg);
+      background-size: cover;
+      border-radius: 15px;
+      padding: 40px;
+      width: 80%;
+      max-width: 800px;
+      text-align: center;
+      box-shadow: 0 4px 25px rgba(0,0,0,0.3);
+      position: relative;
+      z-index: 1;
+    }
+
+    h1 {
+      color: #1b650f;
+      margin-bottom: 20px;
+      font-size: 2em;
+    }
+
+    p {
+      color: #105f1c;
+      font-size: 18px;
+      line-height: 1.8;
+      margin-bottom: 25px;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 30px;
+      background-color: #4A148C;
+      background-image: url(image-2.png);
+      background-size: cover;
+      color: rgba(0, 0, 0, 0.399);
+      text-decoration: none;
+      border-radius: 10px;
+      transition: 0.3s;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .back-btn:hover {
+      background-color: #6A1B9A;
+      transform: scale(1.08);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="content-box">
+    <h1>Revision Page</h1>
+    <p style="font-size:20px;">
+      Welcome to the Revision Page!  
+      <br> whatever.
+    </p>
+
+  <a href="CSP.2.html.html" class="back-btn">Back to Home</a>
+
+
+  </div>
+
+
+</body>
+</html>
